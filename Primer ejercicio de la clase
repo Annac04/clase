@@ -1,0 +1,54 @@
+//realizar un programa que muestre en pantakkalas raices de una ecuacion cuadratica cuyos coeficientes sean ingresados por teclado
+
+#include <iostream>
+#include <cmath>
+
+using namespace std;
+
+int main () {
+	
+	float a= 0;
+	float b= 0;
+	float c= 0;
+	float discriminante= 0;
+	float primerResultado= 0;
+	float SegundoResultado= 0;
+	float coeficiente= 0;
+	
+	cout << "ingrese la variable a:" << endl;
+	cin >> a;
+	
+	cout << "ingrese la variable b:" << endl;
+	cin >> b;
+	
+	cout << "ingrese la variable c:" << endl;
+	cin >> c;
+	
+	
+	discriminante = b*b - (4 * a * c);
+
+     if (a==0) {
+    	cout << "no es una ecuacion cuadratica" << endl;
+    }
+
+	if (discriminante < 0){
+		cout << "no tiene raices" << endl;
+		
+	}
+	else if(discriminante > 0){
+		cout << "tiene dos raices" << endl;
+		primerResultado = (-b + sqrt(discriminante)) / (2 * a);
+		cout << "el primer resultado es=" << primerResultado << endl;
+		
+		SegundoResultado = (-b - sqrt (discriminante)) / (2 * a);
+	cout << "el segundo resultado=" << SegundoResultado << endl;
+	
+	}
+	else if(discriminante == 0){
+		cout << "tiene una raiz" << endl;
+		primerResultado = (-b + sqrt(discriminante)) / (2 * a);
+		cout << "el primer resultado es=" << primerResultado << endl;
+	}
+	
+	return 0;
+}
